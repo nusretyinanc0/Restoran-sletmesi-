@@ -1,0 +1,6 @@
+# ninja log v6
+29	418	7886685338748970	build.ninja	4fdb4c20bc7e615b
+84	1016	7886673294235247	CMakeFiles/RestoranYonetimProjesi.dir/main.cpp.obj	3a67b54856830e3b
+1017	1610	7886673303561702	RestoranYonetimProjesi.exe	36b2afe76e40d51f
+30	610	7886685363492717	CMakeFiles/restoran_yonetim.dir/main.cpp.obj	afc0b4fd84447c6
+612	763	7886685369301050	restoran_yonetim.exe	dae84fcd35d51b

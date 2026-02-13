@@ -1,0 +1,4 @@
+101,101,4,Salon,Bos
+102,102,2,Bahce,Bos
+103,103,6,VIP,Bos
+104,104,4,Teras,Bos

@@ -1,0 +1,11 @@
+1,(Tavuk Doner Durum),135.0,1,5
+2,(Pilav Ustu Tavuk Doner),175.0,1,10
+3,(Et Doner Durum),145.0,1,5
+4,(Et Doner Porsiyon),185.0,1,12
+5,(Et Doner Ekmek Arasi),125.0,1,7
+6,(Sutlac),125.0,3,10
+7,(Kazandibi),125.0,3,10
+8,(Ayran),45.0,2,2
+9,(Salgam),45.0,2,2
+10,(Gazli Icecek),45.0,2,1
+11,(Su),45.0,2,1
